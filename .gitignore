@@ -1,0 +1,35 @@
+# Pipeline output directories
+fastqc_raw/
+fastqc_trim/
+reads_trim/
+sam/
+bam/
+sort_bam/
+dedup_bam/
+mpileup/
+varscan/
+bcf/
+bcftools_vcf/
+freebayes_vcf/
+vt_vcf/
+consensus_vcf/
+annovar/
+clinvar_results/
+
+# Sequencing / alignment / variant files, wherever they end up
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.bcf
+*.bcf.csi
+*.pileup
+*.vcf
+*.vcf.gz
+
+# OS / editor cruft
+.DS_Store
+*.swp
